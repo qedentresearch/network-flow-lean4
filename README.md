@@ -26,4 +26,4 @@ lake env lean AuditCheck.lean
 
 ## License & Attribution
 Licensed under Apache-2.0 (compatible with `leanprover-community/mathlib4`).  
-**Witness Research** · Founded by Aarav Shah · `witnessresearchlive@gmail.com`
+**Qedent Research** · Founded by Aarav Shah · `witnessresearchlive@gmail.com`
